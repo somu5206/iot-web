@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RentNest — House Rental Website
 
 A new React + TypeScript + Vite website with Tailwind CSS v4, Framer Motion and Lucide icons.
@@ -44,3 +45,6 @@ This project follows the common `src/components/ui` component organization and u
 ## Add real property data
 
 Edit `initialProperties` in `src/App.tsx`. For each listing, provide the verified title, address/area, rent, deposit, BHK, bathroom count, furnishing status, real property photo URL and owner contact number.
+=======
+# iot-web
+>>>>>>> 3b3c16e3a19608e86e7ed4b3f1f1a07b9e565b01
